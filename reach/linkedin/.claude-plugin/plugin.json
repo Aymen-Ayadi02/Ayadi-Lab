@@ -1,0 +1,7 @@
+{
+  "name": "reach-linkedin",
+  "description": "Platform-aware LinkedIn writing skills. Generic engine + swappable profile folders. Supports multiple accounts. References are web-sourced, dated, and self-updating on command.",
+  "author": {
+    "name": "Aymen Ayadi"
+  }
+}
