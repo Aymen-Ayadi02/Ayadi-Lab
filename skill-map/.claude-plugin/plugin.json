@@ -1,0 +1,9 @@
+{
+  "name": "skill-map",
+  "description": "A living, objective skill profile system. Tracks your skills, knowledge gaps, experience levels, and growth trajectory. Runs silently in the background and surfaces when called.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Aymen Ayadi",
+    "github": "https://github.com/Aymen-Ayadi02"
+  }
+}
