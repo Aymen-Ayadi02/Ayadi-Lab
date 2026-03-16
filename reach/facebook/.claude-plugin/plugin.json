@@ -1,0 +1,7 @@
+{
+  "name": "reach-facebook",
+  "description": "Platform-aware Facebook writing skills. Generic engine + swappable profile folders. Supports personal profiles, business pages, and group posting. References are web-sourced, dated, and self-updating on command.",
+  "author": {
+    "name": "Aymen Ayadi"
+  }
+}

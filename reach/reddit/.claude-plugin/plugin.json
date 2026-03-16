@@ -1,0 +1,7 @@
+{
+  "name": "reach-reddit",
+  "description": "Platform-aware Reddit writing skills. Community-first approach with built-in anti-ban compliance, subreddit rule awareness, and karma strategy. Generic engine + swappable profile folders per account.",
+  "author": {
+    "name": "Aymen Ayadi"
+  }
+}
